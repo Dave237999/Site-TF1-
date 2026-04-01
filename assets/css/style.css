@@ -1,0 +1,104 @@
+* {
+    text-decoration: none;
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+/*@media (min-width: 1037px) {
+    .container {
+        width: 80%;
+    }
+}*/
+
+.navbar {
+    position: fixed;
+    background-color: #080619;
+    display: flex;
+    justify-content: space-between;
+    margin: 0px;
+    padding: 10px 20px;
+    height: 55px;
+    font-weight: bold;
+    width: 100%;
+    z-index: 100;
+}
+.nav{
+    word-spacing: 10px;
+}
+.navbar a, i{
+    color: white;
+}
+.bg1 {
+    background-image: url(./images/background-ott-rien-ne-tefface-d5dd73-31ffe2-0@1x.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 800px;
+    width: 100%;
+    position: relative;
+    top: 75px;
+}
+.section1 {
+    background-color: #03001E;
+    height: 750px;
+}
+.section2 {
+    height: 600px;
+
+}
+.section3 {
+    background-color: #03001E;
+    height: 350px;
+
+}
+@media screen and (max-width: 1033px) {
+    .nave, .nav2 {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 1033px) {
+    .nave2 {
+        display: none;
+    } 
+}
+.section4 {
+    background-color: #03001E;
+    height: 520px;
+}
+.section5 {
+    background-color: #03001E;
+    height: 500px;
+}
+.bg2 {
+    background-image: url(./images/promotion-banner-m-small-5ab8b4-a02c7c-0@1x.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 90% 120%;
+    min-height: 500px;
+    width: 100%;
+}
+.bg3 {
+    background-image: url(./images/promotion-banner-m-large-premium-a48c5a-3d160f-0@2x.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 500px;
+    background-size: 90% 70%;
+}
+.footer-section a {
+    color: #babab1;
+}
+.footer-section2 a {
+    color: #babab1;
+}
+
+
+.bg-serie1 {
+    background-image: url(./images/background-tv-dca0c8-071ae8-0@3x.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    min-height: 500px;
+    width: 100%;
+    height: 645px;
+}
